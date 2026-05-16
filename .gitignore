@@ -1,0 +1,31 @@
+# Environment
+.env
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+
+# Model files (too large for git — use git-lfs or store on cloud)
+models/*.h5
+models/*.pb
+models/saved_model/
+
+# Data
+data/
+*.wav
+*.mp3
+*.ogg
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Kaggle
+~/.kaggle/
+
+# IDE
+.vscode/
+.idea/
+
+# Render
+.render-buildpacks.json
